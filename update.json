@@ -1,12 +1,12 @@
 {
-  "versionCode": 23,
-  "versionName": "1.22",
+  "versionCode": 24,
+  "versionName": "1.23",
   "notes": {
-    "ja": "クリスマスリースの配布を開始しました。コード「XMAS2026」を入力すると受け取れます。設定画面に「クレジット」も追加しました（リリースノートはお知らせベルのパネルから見られます）。",
-    "en": "Christmas Wreath giveaway has started: enter the code \"XMAS2026\" to claim it. Also added \"Credits\" to Settings (release notes are now in the notification bell panel).",
-    "ko": "크리스마스 리스 배포를 시작했습니다. 코드 \"XMAS2026\"을 입력하면 받을 수 있습니다. 설정 화면에 '크레딧'도 추가했습니다 (릴리스 노트는 알림 종 패널에서 볼 수 있습니다).",
-    "zh-TW": "聖誕花環開始發放：輸入代碼「XMAS2026」即可領取。設定畫面也新增了「製作名單」（更新說明改在通知鈴鐺面板查看）。",
-    "zh-CN": "圣诞花环开始发放：输入代码“XMAS2026”即可领取。设置画面也新增了“制作名单”（更新说明改在通知铃铛面板查看）。"
+    "ja": "接続の安定性と応答速度を改善しました。PC版「TAPTAIKO CONTROL 1.4.0」も公開しました（USB接続専用・低遅延化）。GitHubまたはBOOTHからダウンロードできます。",
+    "en": "Improved connection stability and response speed. PC app \"TAPTAIKO CONTROL 1.4.0\" is also available (USB connection only, lower latency) on GitHub and BOOTH.",
+    "ko": "연결 안정성과 응답 속도를 개선했습니다. PC 버전 \"TAPTAIKO CONTROL 1.4.0\"도 공개했습니다(USB 연결 전용, 저지연). GitHub 또는 BOOTH에서 다운로드할 수 있습니다.",
+    "zh-TW": "改善了連接穩定性與回應速度。PC 版「TAPTAIKO CONTROL 1.4.0」也已公開（僅支援 USB 連接，延遲更低），可在 GitHub 或 BOOTH 下載。",
+    "zh-CN": "改善了连接稳定性和响应速度。PC 版“TAPTAIKO CONTROL 1.4.0”也已发布（仅支持 USB 连接，延迟更低），可在 GitHub 或 BOOTH 下载。"
   },
   "codes": [
     {
@@ -24,7 +24,7 @@
         "en": "Now available",
         "ko": "배포 중",
         "zh-TW": "發放中",
-        "zh-CN": "发放中"
+        "zh-CN": "圣诞花环"
       }
     }
   ]
